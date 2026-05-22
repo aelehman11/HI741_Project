@@ -1,0 +1,75 @@
+alice,clinician,Login Successful!,2026-05-21 08:44:55
+anisa,Unknown,Failed Login,2026-05-21 08:45:44
+alice,clinician,Login Successful!,2026-05-21 11:01:52
+alice,clinician,Retrieve Patient P5,2026-05-21 11:02:08
+alice,clinician,Count Visits 2025-08-13,2026-05-21 11:03:11
+alice,clinician,View Note P76,2026-05-21 11:03:51
+dave,admin,Login Successful!,2026-05-21 11:19:10
+dave,admin,Count Encounters,2026-05-21 11:19:24
+dave,admin,Count Encounters,2026-05-21 11:19:31
+dave,admin,Count Encounters,2026-05-21 11:22:30
+dave,admin,Login Successful!,2026-05-21 11:23:25
+dave,admin,Count Encounters,2026-05-21 11:23:27
+dave,admin,Login Successful!,2026-05-21 11:54:50
+dave,admin,Login Successful!,2026-05-21 11:57:28
+dave,admin,Monitor Workload,2026-05-21 11:57:29
+dave,admin,Login Successful!,2026-05-21 12:06:55
+dave,admin,Login Successful!,2026-05-21 12:11:19
+dave,admin,Department Statistics,2026-05-21 12:11:21
+carol,management,Login Successful!,2026-05-21 12:37:09
+carol,management,Monitor Revenue,2026-05-21 12:37:12
+carol,management,Login Successful!,2026-05-21 12:49:11
+carol,management,Generate Statistics,2026-05-21 12:49:13
+alice,clinician,Login Successful!,2026-05-21 12:51:28
+alice,clinician,Retrieve Patient P1,2026-05-21 12:51:50
+alice,clinician,Remove Patient P201,2026-05-21 12:54:14
+alice,clinician,Count Visits 2025-05-21,2026-05-21 12:56:59
+alice,clinician,View Note P182,2026-05-21 12:58:09
+alice,clinician,Login Successful!,2026-05-21 13:02:30
+alice,clinician,Add Patient P201,2026-05-21 13:02:55
+alice,clinician,Remove Patient P201,2026-05-21 13:03:21
+dave,admin,Login Successful!,2026-05-21 13:04:01
+dave,admin,Count Encounters,2026-05-21 13:04:03
+dave,admin,Department Statistics,2026-05-21 13:04:06
+dave,admin,Monitor Workload,2026-05-21 13:04:09
+carol,management,Login Successful!,2026-05-21 13:05:27
+carol,management,Monitor Revenue,2026-05-21 13:05:29
+carol,management,Generate Statistics,2026-05-21 13:05:32
+alice,clinician,Login Successful!,2026-05-21 15:33:29
+alice,clinician,Retrieve Patient P25,2026-05-21 15:33:46
+alice,clinician,Count Visits 2026-05-21,2026-05-21 15:34:55
+alice,clinician,Count Visits 2026-05-21,2026-05-21 15:35:41
+dave,admin,Login Successful!,2026-05-21 15:36:15
+dave,admin,Count Encounters,2026-05-21 15:36:18
+dave,admin,Department Statistics,2026-05-21 15:36:22
+dave,admin,Monitor Workload,2026-05-21 15:36:34
+dave,admin,Login Successful!,2026-05-21 15:41:42
+alice,clinician,Login Successful!,2026-05-21 16:25:42
+alice,clinician,Add Patient P201,2026-05-21 16:26:29
+mia,management,Login Successful!,2026-05-22 07:22:12
+mia,management,Monitor Revenue,2026-05-22 07:22:14
+mia,management,Generate Statistics,2026-05-22 07:22:17
+erin,admin,Login Successful!,2026-05-22 07:22:39
+erin,admin,Count Encounters,2026-05-22 07:22:40
+erin,admin,Department Statistics,2026-05-22 07:22:42
+erin,admin,Monitor Workload,2026-05-22 07:22:45
+alice,clinician,Login Successful!,2026-05-22 09:17:05
+alice,clinician,Login Successful!,2026-05-22 09:21:29
+alice,clinician,Login Successful!,2026-05-22 09:22:25
+alice,clinician,Login Successful!,2026-05-22 09:32:51
+alice,clinician,Retrieve Patient P25,2026-05-22 09:32:57
+alice,clinician,Add Patient P202,2026-05-22 09:33:40
+alice,clinician,Retrieve Patient P202,2026-05-22 09:33:47
+alice,clinician,Remove Patient P202,2026-05-22 09:33:57
+alice,clinician,Count Visits 2026-05-22,2026-05-22 09:34:13
+alice,clinician,View Note P34,2026-05-22 09:35:08
+frank,admin,Login Successful!,2026-05-22 09:36:07
+frank,admin,Count Encounters,2026-05-22 09:36:08
+frank,admin,Department Statistics,2026-05-22 09:36:11
+frank,admin,Monitor Workload,2026-05-22 09:36:14
+sam,management,Login Successful!,2026-05-22 09:37:27
+sam,management,Monitor Revenue,2026-05-22 09:37:28
+sam,management,Generate Statistics,2026-05-22 09:37:31
+paige,nurse,Login Successful!,2026-05-22 09:44:05
+alice,clinician,Login Successful!,2026-05-22 10:16:30
+nina,nurse,Login Successful!,2026-05-22 10:19:55
