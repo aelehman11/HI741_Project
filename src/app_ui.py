@@ -37,7 +37,7 @@ class ClinicalDataApp:
 		title_label = tk.Label(
 			self.window,
 			text="User Login",
-			font=("Arial", 18)
+			font=("Arial", 20)
 		)
 		title_label.pack(pady=20)
 
